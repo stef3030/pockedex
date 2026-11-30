@@ -17,9 +17,7 @@ for pokemon in data:
 Types = input ("what pokemon type are you looking for?:")
 for pokemon in data:
     for stuff in pokemon["type"]:
-      #fix if statement so doesnt matter cap or no cap
       if stuff.lower() == Types.lower():
-        #specify language
         print(pokemon["name"][Language]) 
 
          
