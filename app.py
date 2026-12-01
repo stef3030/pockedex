@@ -9,23 +9,20 @@ print(text.lower())
 
 
 
-
 Language = input('what language would you like to continue in?:')
 for pokemon in data:
     print (pokemon["name"][Language])
-    
+doodoo = []
 Types = input ("what pokemon type are you looking for?:")
 for pokemon in data:
     for stuff in pokemon["type"]:
       if stuff.lower() == Types.lower():
-        print(pokemon["name"][Language]) 
-
-         
-      #fix this
-      #if :
-       # print("No Pokemon found")
-        #break
-
+        doodoo.append(pokemon["name"][Language])
+    if stuff.lower != Types.lower():
+      print ("nothing found")
+      break
+print(doodoo)
+     
 #loop for the love of God
 #then inside the loop LOOK AT THWE TYPES
 #hank sit down
