@@ -18,9 +18,10 @@ for pokemon in data:
     for stuff in pokemon["type"]:
       if stuff.lower() == Types.lower():
         doodoo.append(pokemon["name"][Language])
+        break
     if stuff.lower != Types.lower():
-      print ("nothing found")
-      break
+      print ("nothing found under that type")
+
 print(doodoo)
      
 #loop for the love of God
