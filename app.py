@@ -4,26 +4,32 @@ pokedex = open("./pokedex.json", encoding = "utf8")
 ## create variable "data" that represents the enitre pokedex list
 data = json.load(pokedex)
 
-text = "TEST"
-print(text.lower())
 
+for pokemon in data:
+   print (pokemon["name"])
 
-
-Language = input('what language would you like to continue in?:')
+""" Language = input('what language would you like to continue in?:')
 for pokemon in data:
     print (pokemon["name"][Language])
+    
 doodoo = []
 Types = input ("what pokemon type are you looking for?:")
 for pokemon in data:
     for stuff in pokemon["type"]:
       if stuff.lower() == Types.lower():
         doodoo.append(pokemon["name"][Language])
-        break
+        
     if stuff.lower != Types.lower():
       print ("nothing found under that type")
 
 print(doodoo)
-     
+
+ """
+""" search = input ("what pokemon are you lookinmg for")
+for pokemon in data:
+   if search  """
+moves = open("./moves.json", encoding = "utf8")
+
 #loop for the love of God
 #then inside the loop LOOK AT THWE TYPES
 #hank sit down
