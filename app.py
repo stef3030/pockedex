@@ -8,7 +8,7 @@ data = json.load(pokedex)
 for pokemon in data:
    print (pokemon["name"])
 
-""" Language = input('what language would you like to continue in?:')
+Language = input('what language would you like to continue in?:')
 for pokemon in data:
     print (pokemon["name"][Language])
     
@@ -24,11 +24,22 @@ for pokemon in data:
 
 print(doodoo)
 
- """
-""" search = input ("what pokemon are you lookinmg for")
+found = []
+search = input ("what pokemon are you looking for?:")
 for pokemon in data:
-   if search  """
+    if search in (pokemon["name"][Language]):
+      found.append (pokemon["name"][Language])
+if search not in (pokemon["name"][Language]):
+       print ("not found")
+print (found)
+   
 moves = open("./moves.json", encoding = "utf8")
+
+for stuff in data('moves'):
+   print ("egg")
+
+
+
 
 #loop for the love of God
 #then inside the loop LOOK AT THWE TYPES
