@@ -34,9 +34,10 @@ if search not in (pokemon["name"][Language]):
 print (found)
    
 moves = open("./moves.json", encoding = "utf8")
-
-for stuff in data('moves'):
-   print ("egg")
+data2= json.load(moves)
+charactermoves = input ("which pokemon are you searching for?:")
+#for stuff in data2:
+   
 
 
 
