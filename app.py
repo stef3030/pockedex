@@ -35,10 +35,10 @@ print (found)
    
 moves = open("./moves.json", encoding = "utf8")
 data2= json.load(moves)
-charactermoves = input ("which pokemon are you searching for?:")
-#for stuff in data2:
-   
-
+charactermoves = input ("search for a pokemon:")
+for pokemon in pokedex:
+  for stuff in data2:
+   if charactermoves in (pokemon["name"])
 
 
 
