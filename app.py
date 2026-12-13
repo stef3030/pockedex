@@ -46,7 +46,7 @@ def pokemon_moves():
       if charactermoves == pokemon["name"][Language].lower():
          pokemon_types=pokemon["type"]
    if len(pokemon_types) == 0:
-      print (pokemon not found")
+      print ("pokemon not found")
       return
       
    found_moves = []
