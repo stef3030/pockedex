@@ -25,6 +25,9 @@ for pokemon in data:
     else:
       print ("nothing found under that type")
 
+
+moves = open("./moves.json", encoding = "utf8")
+data2= json.load(moves)
 def pokemon_search():
 found2 = []
 search = input ("what pokemon are you looking for?:")
@@ -35,13 +38,28 @@ if len (found2) > 0
    print (found)
 else:
    print ("not found")
+def pokemon_moves():
+   charactermoves = input ("search for a pokemon:")
+   pokemon_types = []
    
-moves = open("./moves.json", encoding = "utf8")
-data2= json.load(moves)
-charactermoves = input ("search for a pokemon:")
-for pokemon in pokedex:
-  for stuff in data2:
-   if charactermoves in (pokemon["name"])
+   for pokemon in data:
+      if charactermoves == pokemon["name"][Language].lower():
+         pokemon_types=pokemon["type"]
+   if len(pokemon_types) == 0:
+      print (pokemon not found")
+      return
+      
+   found_moves = []
+   
+
+ for move in data2:
+        if move["type"].lower() in [t.lower() for t in pokemon_types]:
+            found_moves.append(move["ename"])
+
+    if len(found_moves) > 0:
+        print("Moves this Pokemon could learn:", found_moves)
+    else:
+        print("No moves found for this Pokemon's types.")
 
 
 
