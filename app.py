@@ -10,17 +10,17 @@ for pokemon in data:
 
 Language = input('what language would you like to continue in?:')
 for pokemon in data:
+   if Language in pokemon["name"]:
     print (pokemon["name"][Language])
 
-
+def pokemon_type():
 found = []
 Types = input ("what pokemon type are you looking for?:")    
-def pokemon_type():
    for pokemon in data:
       for stuff in pokemon["type"]:
          if stuff == Types:
             found.append(pokemon["name"][Language])
-         if len(found)<0:
+         if len(found)==0:
             print ("nothing found under that type")
 print(found)
 
@@ -28,10 +28,10 @@ print(found)
 moves = open("./moves.json", encoding = "utf8")
 data2= json.load(moves)
 
-found2 = []
-search = input ("what pokemon are you looking for?:")
-
 def pokemon_search():
+   found2 = []
+   search = input ("what pokemon are you looking for?:")
+   
    for pokemon in data:
     if search in pokemon["name"][Language].lower():
       found2.append (pokemon["name"][Language])
@@ -39,20 +39,20 @@ if len (found2) > 0:
    print (found2)
 else:
    print ("not found")
+
+
 def pokemon_moves():
    charactermoves = input ("search for a pokemon:")
    pokemon_types = []
    
    for pokemon in data:
       if charactermoves == pokemon["name"][Language].lower():
-         pokemon_types=pokemon["type"]
+         pokemon_types = pokemon["type"]
    if len(pokemon_types) == 0:
       print ("pokemon not found")
       return
       
    found_moves = []
-   
-
    for move in data2:
       if move["type"].lower() in [t.lower() for t in pokemon_types]:
             found_moves.append(move["ename"])
