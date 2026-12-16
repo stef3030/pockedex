@@ -14,7 +14,7 @@ for pokemon in data:
     print (pokemon["name"][Language])
 
 def pokemon_type():
-found = []
+   found = []
 Types = input ("what pokemon type are you looking for?:")    
    for pokemon in data:
       for stuff in pokemon["type"]:
